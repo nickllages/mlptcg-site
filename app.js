@@ -141,7 +141,7 @@ function ownershipOf(d) {
 async function refreshAccount() {
   try {
     const st = await api("GET", "/status");
-    S.online = true; S.me = st.user; S.ai = st.ai; S.invite = st.invite_code;
+    S.online = true; S.me = st.user; S.ai = st.ai; S.invite = st.invite_code; S.lan = st.lan || [];
     if (S.me) {
       const [c, dk] = await Promise.all([api("GET", "/collection"), api("GET", "/decks")]);
       S.own = c.collection || {}; S.decks = dk.decks || [];
@@ -229,7 +229,7 @@ function showCard(id, push) {
       ${t ? `<div class="effect">${effectHtml(t)}</div>` : `<div class="effect muted">No effect text on file for this card.</div>`}
       ${(() => { const rows = [c, ...alts].map(x => [x, PRICES[x.id]]).filter(r => r[1]);
         if (!rows.length) return isHighRarity(c) ? `<p class="muted" style="font-size:13px">No price data for this card yet.</p>` : "";
-        return `<h3 style="font-size:15px;margin:16px 0 6px">Average price</h3><table class="mini-table"><tbody>${rows.map(([x, p]) => `<tr><td><span class="mono">${esc(x.id)}</span>${x.id.startsWith("※") ? ' <span class="tag">alt art</span>' : ""}</td><td class="num"><b>${money(p.avg)}</b></td><td class="muted" style="font-size:12px">${Object.entries(p.src).map(([s, v]) => `${esc((PRICE_SRC[s] || s).replace(/\s*\(.*\)/, ""))} ${money(v)}`).join(" · ")}</td></tr>`).join("")}</tbody></table><p class="muted" style="font-size:11px;margin:4px 0 0">PriceCharting = completed sales, ungraded. Sunshine Games = store price. Updated ${esc((D.prices || {}).updated || "")}.</p>`; })()}
+        return `<h3 style="font-size:15px;margin:16px 0 6px">Average price</h3><table class="mini-table"><tbody>${rows.map(([x, p]) => `<tr><td><span class="mono">${esc(x.id)}</span>${x.id.startsWith("※") ? ' <span class="tag">alt art</span>' : ""}</td><td class="num"><b>${money(p.avg)}</b></td><td class="muted" style="font-size:12px">${Object.entries(p.src).map(([s, v]) => `${esc((PRICE_SRC[s] || s).replace(/\s*\(.*\)/, ""))} ${money(v)}${s === "ebay" && p.ebay_listings ? ` (${p.ebay_listings} listings)` : ""}`).join(" · ")}</td></tr>`).join("")}</tbody></table><p class="muted" style="font-size:11px;margin:4px 0 0">PriceCharting = completed sales, ungraded. Sunshine Games = store price. eBay = median Buy It Now asking price. Updated ${esc((D.prices || {}).updated || "")}.</p>`; })()}
       <h3 style="font-size:15px;margin:16px 0 6px">Play rate by Main Character</h3>
       ${play.length ? `<table class="mini-table"><tbody>${play.map(p => `<tr><td>${esc(p.arch)}</td><td style="width:45%"><div class="rate"><div class="track"><div class="fill" style="width:${p.rate * 100}%"></div></div><b>${pct(p.rate)}</b></div></td><td class="num muted">${fmt1(p.avg)} avg · ${p.n} decks</td></tr>`).join("")}</tbody></table>` : `<p class="muted">Not in any complete decklist we collected.</p>`}
       ${alts.length ? `<h3 style="font-size:15px;margin:16px 0 6px">Other printings (${alts.length})</h3><p class="mono muted">${alts.map(a => esc(a.id)).join(" · ")}</p>` : ""}`;
@@ -921,6 +921,7 @@ function showAuth(mode) {
 function showAccount() {
   openModal(`<h2 style="font-size:20px">${esc(S.me.username)}${S.me.is_admin ? ` <span class="tag acc">admin</span>` : ""}</h2>
     ${S.invite ? `<p style="font-size:14px">Invite code for friends: <b class="mono" style="font-size:15px">${esc(S.invite)}</b><br><span class="muted" style="font-size:12px">Change it in config.json on the host PC.</span></p>` : ""}
+    ${(S.lan || []).length ? `<p style="font-size:14px">Friends on your Wi-Fi open: ${S.lan.map(u => `<b class="mono">${esc(u)}</b>`).join(" or ")}</p>` : ""}
     <form class="form" id="pw-form" style="margin-top:10px"><b style="font-size:14px">Change password</b>
       <label>Current password<input type="password" id="pw-old" autocomplete="current-password" required></label>
       <label>New password<input type="password" id="pw-new" autocomplete="new-password" minlength="8" required></label>
