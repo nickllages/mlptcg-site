@@ -1,4 +1,4 @@
-# Harmony Deck Lab (online edition)
+# MLPTCG (online edition)
 
 Card database, per-archetype consensus, tournament decklists, deck builder and solo simulator for the Kayou My Little Pony Trading Card Game, as a static website.
 
