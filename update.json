@@ -1,8 +1,8 @@
 {
-"version": "2026.12.07.223911",
+"version": "2026.12.07.224521",
 "minNative": 2,
 "files": {
-"app.js": "d05d33255200d6ad7e4fd03023fa8b10c9959a832e2279f46a5007a4d4b56b95",
+"app.js": "0a67761ee7d9da2d8e67b004b5d4c5c85dd7b3ec3b0b38c11e854b8e1a0c7920",
 "cloud.js": "b87e4eca8ecb22f87e387631ffdf7af56b22d4d8d0191ee7d01ea9679051ceb8",
 "data.js": "c7d7f5a89b90651506d667512bcab909e5daf71423d94e0ccfe2a3d3ec10675a",
 "icons/app.ico": "79d39be0a7027bd2bae3d71c11b35259964239ed4896e20aef805dee0341be3a",
@@ -11,7 +11,7 @@
 "icons/icon-192.png": "a7a43860f0ee8868a3cffc4ca17ec83ba35f744f42bb3bc5b4f4767bf6e28781",
 "icons/icon-512.png": "77d00411acc4d257bacaa2405b5280c8ac847b106b5ec57c64f5def5f34891f7",
 "icons/icon-maskable-512.png": "6071f5ae7aeb0c3a830c9f1d2e4f5a35cc3553826b8318d695b0bd1b114d8336",
-"index.html": "020d09446659125b8cf7337100e108488a1d94f6906449a8eb6d4f02b786c8f7",
+"index.html": "6cfb0e3de51d93c29a86516df752b6bb4974c708eeba251428bf922b9d470814",
 "manifest.webmanifest": "0d3fa2bcd191f77622c4f0fc84ac251b3dc713752cc50f1fea5ffb6bda40505e",
 "privacy.html": "65d91e114132aeef5b3ef313b84840c885122a31d54605278f76e4262ada20dc",
 "sim.css": "013fe350df2c1fba8f4cf1d2ea4e8e1129d5031863531281b22aa2be350ff099",
@@ -30,5 +30,10 @@
 "styles.css": "551b8fc318c40bfe3b79ea28f469cb187e2be8cffe53e977ee5d43d0af2afc48",
 "vendor/PEERJS-LICENSE.txt": "9407807dba7f47a79bfb3ac55759d63d77c9371ebd0616d5a093e97d3e810397",
 "vendor/peerjs.min.js": "ad5d8870d1e389914f9cba8d35be313c4327c69ee0a221e482e9bf7621136fe5"
+},
+"apk": {
+"code": 4,
+"name": "1.3",
+"url": "MLPTCG.apk"
 }
 }
