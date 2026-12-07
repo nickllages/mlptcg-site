@@ -1,5 +1,5 @@
 {
-"version": "2026.12.07.224521",
+"version": "2026.12.07.224922",
 "minNative": 2,
 "files": {
 "app.js": "0a67761ee7d9da2d8e67b004b5d4c5c85dd7b3ec3b0b38c11e854b8e1a0c7920",
@@ -11,7 +11,7 @@
 "icons/icon-192.png": "a7a43860f0ee8868a3cffc4ca17ec83ba35f744f42bb3bc5b4f4767bf6e28781",
 "icons/icon-512.png": "77d00411acc4d257bacaa2405b5280c8ac847b106b5ec57c64f5def5f34891f7",
 "icons/icon-maskable-512.png": "6071f5ae7aeb0c3a830c9f1d2e4f5a35cc3553826b8318d695b0bd1b114d8336",
-"index.html": "6cfb0e3de51d93c29a86516df752b6bb4974c708eeba251428bf922b9d470814",
+"index.html": "3c90f412b58d9a74a1c38260034475d63a29d263e969c12acdf2dd7d5863f33d",
 "manifest.webmanifest": "0d3fa2bcd191f77622c4f0fc84ac251b3dc713752cc50f1fea5ffb6bda40505e",
 "privacy.html": "65d91e114132aeef5b3ef313b84840c885122a31d54605278f76e4262ada20dc",
 "sim.css": "013fe350df2c1fba8f4cf1d2ea4e8e1129d5031863531281b22aa2be350ff099",
@@ -27,7 +27,7 @@
 "sprites/s7.jpg": "fce6ca0773570ef17e727faa2996f7653886cc14dbfd98086b1bf123a460787b",
 "sprites/s8.jpg": "53cf743646950ab6c48de04c1ef15b6e5e6b1f0ac8f5467409a62dff021dcb8b",
 "sprites/s9.jpg": "20884c95ed003fba91d5d2d1b5a53133561ee21d9502d21cf936b52678b6a699",
-"styles.css": "551b8fc318c40bfe3b79ea28f469cb187e2be8cffe53e977ee5d43d0af2afc48",
+"styles.css": "229aceedd412c35bb2f6c39a751ee91be61c44687604448adbe5984b7b8e4cf5",
 "vendor/PEERJS-LICENSE.txt": "9407807dba7f47a79bfb3ac55759d63d77c9371ebd0616d5a093e97d3e810397",
 "vendor/peerjs.min.js": "ad5d8870d1e389914f9cba8d35be313c4327c69ee0a221e482e9bf7621136fe5"
 },
